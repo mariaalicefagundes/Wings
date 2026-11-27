@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Cadastro de pacote</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Cadastro de pacote">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="painel-gestor.html">Painel</a></li><li><a href="gestao-pacotes.html" class="ativo">Pacotes</a></li><li><a href="descontos.html">Descontos</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="historico-vendas.html">Vendas</a></li><li><a href="relatorios.html">Relatórios</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Gestor</span>
+            <a href="painel-gestor.html" class="avatar" title="Meu perfil">GE</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <main class="conteudo medio">
+
+        <p class="migalhas"><a href="gestao-pacotes.html">Pacotes</a> › Cadastro e edição</p>
+        <h1>Cadastro e edição de pacote</h1>
+        <div class="cartao">
+            <form novalidate action="gestao-pacotes.html#salvo" method="get">
+                <div class="linha"><div class="grupo"><label for="nome">Nome do pacote</label><input type="text" id="nome" name="nome" placeholder="Nome do pacote" required ></div><div class="grupo"><label for="destino">Destino</label><input type="text" id="destino" name="destino" placeholder="Cidade, País" required ></div></div>
+                <div class="linha"><div class="grupo"><label for="dias">Duração (dias)</label><input type="number" id="dias" name="dias" placeholder="" required ></div><div class="grupo"><label for="preco">Preço por pessoa (R$)</label><input type="number" id="preco" name="preco" placeholder="" required ></div><div class="grupo"><label for="vagas">Vagas por saída</label><input type="number" id="vagas" name="vagas" placeholder="" required ></div></div>
+                <div class="linha"><div class="grupo"><label for="transp">Transporte</label><select id="transp" name="transp" ><option>Avião (pago)</option><option>Ônibus (pago)</option><option>Carro (autônomo)</option></select></div><div class="grupo"><label for="cat">Categoria</label><select id="cat" name="cat" ><option>-</option><option>Praia</option><option>Aventura</option><option>Família</option><option>Festival</option></select></div></div>
+                <div class="grupo"><label for="rota">Rota e paradas</label><textarea id="rota" rows="4" placeholder="Uma parada por linha"></textarea></div>
+                <div class="grupo"><label for="hosp">Hospedagem incluída</label><textarea id="hosp" rows="2"></textarea></div>
+                <div class="acoes"><button class="btn btn-primario" type="submit">Salvar pacote</button><a href="gestao-pacotes.html" class="btn btn-contorno">Cancelar</a><a href="#excluir" class="btn btn-perigo">Excluir pacote</a></div>
+            </form>
+        </div>
+        <div class="modal-fundo" id="excluir">
+            <div class="modal">
+                <h3>Excluir este pacote?</h3>
+                <p>Esta ação remove o pacote da vitrine e não pode ser desfeita.</p>
+                <div class="acoes">
+                    <a href="gestao-pacotes.html#excluido" class="btn btn-perigo">Excluir</a>
+                    <a href="#" class="btn btn-contorno">Voltar</a>
+                </div>
+            </div>
+        </div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade-gestor.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

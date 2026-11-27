@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Recuperar senha</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Recuperar senha">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-pagina">
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="home.html">Home</a></li><li><a href="home.html#ofertas">Ofertas</a></li><li><a href="termos.html">Termos e Privacidade</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-cadastro">Cadastrar</a>
+        </div>
+    </header>
+
+    <div class="auth">
+        <aside class="auth-visual" aria-hidden="true">
+            <p class="auth-frase auth-frase-topo"><span class="brilho b1">✦</span>Nós criamos o roteiro…</p>
+            <div class="auth-frase-base">
+                <p class="auth-frase" style="position:static"><span class="brilho b2" style="position:static">✦</span> Você cria as<br>memórias.</p>
+                <span class="auth-trilha"><i></i>&#9992;&#xFE0E;</span>
+            </div>
+        </aside>
+
+        <main class="auth-painel">
+            <div class="auth-card">
+            <h1>Recuperar senha</h1>
+            <p class="sub">Informe seu e-mail e enviaremos um link para redefinir sua senha.</p>
+            <!-- Estados do protótipo (para reativar, tire o comentário):
+            <p class="demo-estados">Estados desta tela (protótipo):<a href="#enviado">e-mail enviado</a><a href="#">limpar</a></p>
+            -->
+            <div class="alerta ok estado" id="enviado">Se o e-mail estiver cadastrado, você receberá o e-mail em até 2 minutos. O link de redefinição expira em 30 minutos.</div>
+            <form novalidate action="#enviado" method="get">
+                <div class="grupo"><label for="email">E-mail cadastrado</label><input type="email" id="email" name="email" placeholder="voce@email.com" required ></div>
+                <div class="acoes"><button type="submit" class="btn btn-primario btn-bloco">Enviar link</button></div>
+            </form>
+            <p class="centro" style="margin-top:1rem"><a class="link" href="login.html">Voltar ao login</a></p>
+            </div>
+        </main>
+    </div>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

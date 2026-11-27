@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Cancelar agendamento</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Cancelar agendamento">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="painel-viajante.html">Painel</a></li><li><a href="busca.html">Buscar</a></li><li><a href="meus-agendamentos.html">Meus agendamentos</a></li><li><a href="voucher.html">Voucher</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Viajante</span>
+            <a href="perfil.html" class="avatar" title="Meu perfil">VI</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <main class="conteudo medio">
+
+        <p class="migalhas"><a href="meus-agendamentos.html">Meus agendamentos</a> › Cancelar</p>
+        <div class="cartao">
+            <h1>Cancelar agendamento -</h1>
+            <!-- Estados do protótipo (para reativar, tire o comentário):
+        <p class="demo-estados">Estados desta tela (protótipo):<a href="#prazo">fora do prazo</a><a href="#">limpar</a></p>
+        -->
+            <div class="alerta erro estado" id="prazo">O prazo de cancelamento (até 24 horas antes da saída) já terminou. Entre em contato com a agência.</div>
+            <div class="alerta aviso">Você pode cancelar até 24 horas antes da saída.</div>
+            <dl class="resumo"><dt>Destino</dt><dd>-</dd><dt>Saída</dt><dd>-</dd><dt class="total">Valor a reembolsar</dt><dd class="total">-</dd></dl>
+            <form novalidate action="meus-agendamentos.html#cancelado" method="get">
+                <div class="grupo"><label for="motivo">Motivo do cancelamento</label><select id="motivo" name="motivo" ><option>Mudança de planos</option><option>Problema de saúde</option><option>Encontrei outra opção</option><option>Outro</option></select></div>
+                <div class="grupo"><label for="obs">Observações</label><textarea id="obs" rows="3"></textarea></div>
+                <div class="acoes"><a href="meus-agendamentos.html" class="btn btn-contorno">Manter agendamento</a><a href="#confirma" class="btn btn-perigo">Cancelar agendamento</a></div>
+            </form>
+        </div>
+        <div class="modal-fundo" id="confirma">
+            <div class="modal">
+                <h3>Confirmar cancelamento?</h3>
+                <p>Esta ação não pode ser desfeita. O reembolso será feito na forma de pagamento original.</p>
+                <div class="acoes">
+                    <a href="meus-agendamentos.html#cancelado" class="btn btn-perigo">Sim, cancelar</a>
+                    <a href="#" class="btn btn-contorno">Voltar</a>
+                </div>
+            </div>
+        </div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

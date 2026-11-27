@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Meu perfil</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Meu perfil">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"> 
+        </div>
+        <nav class="menu-principal">
+            <ul>
+                <li><a href="hospedagem.html">Painel</a></li>
+                <li><a href="hospedagem.html#acomodacoes">Acomodações</a></li>
+                <li><a href="agendamentos-servicos-hospedagem.html">Reservas</a></li>
+                <li><a href="painel-parceiro-hospedagem.html">Avaliações</a></li>
+            </ul>
+        </nav>
+        <div class="acoes-menu">
+            <a href="configuracoes-hospedagem.html" class="btn-config" title="Configurações">⚙️</a>
+            <span class="tag-perfil">Hospedagem</span>
+            <a href="perfil-hospedagem.html" class="ativo">
+                <span class="avatar">HO</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="conteudo medio">
+
+        <h1>Meu perfil</h1>
+        <p class="sub">Edite seus dados pessoais e de contato.</p>
+        <div class="cartao">
+            <form novalidate action="perfil.html#salvo" method="get">
+                <h2>Dados pessoais</h2>
+                <div class="linha"><div class="grupo"><label for="nome">Nome completo</label><input type="text" id="nome" name="nome" placeholder="" required value="Nome do Viajante"></div><div class="grupo"><label for="cpf">CPF</label><input type="text" id="cpf" name="cpf" placeholder="" required value="123.456.789-00" disabled></div></div>
+                <div class="grupo"><label for="nasc">Data de nascimento</label><input type="date" id="nasc" name="nasc" placeholder="" required value="2005-04-12"></div>
+                <h2>Contato</h2>
+                <div class="linha"><div class="grupo"><label for="email">E-mail</label><input type="email" id="email" name="email" placeholder="" required value="viajante@email.com"></div><div class="grupo"><label for="tel">Telefone</label><input type="tel" id="tel" name="tel" placeholder="" required value="(34) 99999-0000"></div></div>
+                <h2>Alterar senha</h2>
+                <div class="linha"><div class="grupo"><label for="senha">Nova senha</label><input type="password" id="senha" name="senha" placeholder="Deixe em branco para manter" ></div><div class="grupo"><label for="senha2">Confirmar</label><input type="password" id="senha2" name="senha2" placeholder="" ></div></div>
+                <div class="acoes"><button class="btn btn-primario" type="submit">Salvar alterações</button><a href="privacidade-hospedagem.html" class="btn btn-contorno">Privacidade e dados</a></div>
+            </form>
+        </div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade-hospedagem.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

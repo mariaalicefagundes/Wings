@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Redefinir senha</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Redefinir senha">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-pagina">
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="home.html">Home</a></li><li><a href="home.html#ofertas">Ofertas</a></li><li><a href="termos.html">Termos e Privacidade</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-cadastro">Cadastrar</a>
+        </div>
+    </header>
+
+    <div class="auth">
+        <aside class="auth-visual" aria-hidden="true">
+            <p class="auth-frase auth-frase-topo"><span class="brilho b1">✦</span>Nós criamos o roteiro…</p>
+            <div class="auth-frase-base">
+                <p class="auth-frase" style="position:static"><span class="brilho b2" style="position:static">✦</span> Você cria as<br>memórias.</p>
+                <span class="auth-trilha"><i></i>&#9992;&#xFE0E;</span>
+            </div>
+        </aside>
+
+        <main class="auth-painel">
+            <div class="auth-card">
+            <h1>Redefinir senha</h1>
+            <!-- Estados do protótipo (para reativar, tire o comentário):
+            <p class="demo-estados">Estados desta tela (protótipo):<a href="#expirado">link expirado</a><a href="#">limpar</a></p>
+            -->
+            <div class="alerta erro estado" id="expirado">Este link expirou ou já foi utilizado. <a class="link" href="recuperar-senha.html">Solicitar um novo link</a>-</div>
+            <p class="sub">Crie uma nova senha para sua conta.</p>
+            <form novalidate action="login.html" method="get">
+                <div class="grupo"><label for="senha">Nova senha</label><input type="password" id="senha" name="senha" placeholder="Mínimo 8 caracteres" required ></div>
+                <div class="grupo"><label for="senha2">Confirmar nova senha</label><input type="password" id="senha2" name="senha2" placeholder="Repita a senha" required ></div>
+                <div class="acoes"><button type="submit" class="btn btn-primario btn-bloco">Salvar nova senha</button></div>
+            </form>
+            </div>
+        </main>
+    </div>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

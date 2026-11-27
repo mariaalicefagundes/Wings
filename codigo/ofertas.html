@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Ofertas</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Todas as ofertas de pacotes de viagem do sistema WINGS">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+    <style>
+        /* Estilos só desta página pq ela foi feita atrasada ner */
+        .pagina-ofertas main { margin-bottom: 3rem; }
+        .pagina-ofertas main p { color: #666; margin-top: .5rem; }
+        .pagina-ofertas .secao-ofertas-container { padding: 3rem 0 3.5rem; margin-bottom: 0; }
+        .pagina-ofertas .conteudo-ofertas { width: 90%; max-width: 1600px; margin: 0 auto; }
+        .pagina-ofertas .itens-oferta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; width: 100%; }
+        .paginacao { display: flex; justify-content: center; align-items: center; gap: .6rem; margin-top: 2.5rem; }
+        .paginacao a { min-width: 2.6rem; padding: .55rem .9rem; border: 2px solid var(--laranja); border-radius: 20px; color: var(--laranja); font-weight: 700; text-decoration: none; text-align: center; }
+        .paginacao a:hover, .paginacao a.atual { background-color: var(--laranja); color: var(--branco); }
+        @media (max-width: 900px) { .pagina-ofertas .itens-oferta { grid-template-columns: repeat(2, 1fr); } }
+        @media (max-width: 600px) { .pagina-ofertas .itens-oferta { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body class="pagina-ofertas">
+   <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul>
+                <li><a href="painel-viajante.html">Home</a></li>
+                <li><a href="painel-viajante.html">Ofertas</a></li>
+                <li><a href="painel-viajante.html">Painel</a></li>
+                <li><a href="busca.html">Buscar</a></li>
+                <li><a href="meus-agendamentos.html">Minhas Viagens</a></li>
+            </ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Viajante</span>
+            <a href="perfil.html" class="avatar" title="Meu perfil">VI</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <div style="height: 130px;" aria-hidden="true"></div>
+
+    <nav class="barra-categorias">
+        <ul class="lista-categorias">
+            <li class="item-categoria">
+                <a href="ofertas.html" class="opcao-categoria">
+                    <span class="ic" aria-hidden="true">✈</span>
+                    <span>Família</span>
+                </a>
+            </li>
+            <li class="item-categoria">
+                <a href="ofertas.html" class="opcao-categoria">
+                    <span class="ic" aria-hidden="true">✈</span>
+                    <span>Férias</span>
+                </a>
+            </li>
+            <li class="item-categoria">
+                <a href="ofertas.html" class="opcao-categoria">
+                    <span class="ic" aria-hidden="true">✈</span>
+                    <span>Festivais</span>
+                </a>
+            </li>
+            <li class="item-categoria">
+                <a href="ofertas.html" class="opcao-categoria">
+                    <span class="ic" aria-hidden="true">✈</span>
+                    <span>Aventura</span>
+                </a>
+            </li>
+            <li class="item-categoria">
+                <a href="ofertas.html" class="opcao-categoria">
+                    <span class="ic" aria-hidden="true">✈</span>
+                    <span>Pacotes</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>Todas as ofertas</h1>
+        <p>Escolha o seu próximo destino.</p>
+    </main>
+
+    <section class="secao-ofertas-container" id="ofertas">
+        <div class="conteudo-ofertas">
+            <div class="itens-oferta">
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+                <article class="card-oferta">
+                    <div class="card-img card-foto-neutra" role="img" aria-label="-"></div>
+                    <label class="btn-favorito" aria-label="Favoritar destino"><input type="checkbox" hidden><span class="v">♡</span><span class="c">♥</span></label>
+                    <div class="card-conteudo">
+                        <div class="card-texto">
+                            <h3>-</h3>
+                            <p>-</p>
+                        </div>
+                        <a href="detalhes.html" class="btn-preco">-</a>
+                    </div>
+                </article>
+            </div>
+
+            <nav class="paginacao" aria-label="Paginação das ofertas">
+                <a href="ofertas.html" class="atual" aria-current="page">1</a>
+                <a href="ofertas.html">2</a>
+                <a href="ofertas.html">3</a>
+                <a href="ofertas.html">Próxima →</a>
+            </nav>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <div class="footer-coluna footer-sobre">
+                <div class="logo">
+                    <img src="./imagens/LogoWingsTranspMaior.png" alt="WINGS Logo">
+                    <span>WINGS</span>
+                </div>
+                <p>Conectamos viajantes, agências, hospedagens e companhias aéreas em um só lugar para criar a próxima grande viagem.</p>
+                <div class="redes-sociais">
+                    <a href="https://www.facebook.com" aria-label="Facebook">f</a>
+                    <a href="https://www.linkedin.com" aria-label="LinkedIn">in</a>
+                    <a href="https://www.instagram.com" aria-label="Instagram">ig</a>
+                </div>
+            </div>
+            <div class="footer-coluna">
+                <h4>EXPLORAR</h4>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="ofertas.html">Ofertas</a></li>
+                    <li><a href="busca.html">Pacotes</a></li>
+                    <li><a href="login.html">Minhas viagens</a></li>
+                </ul>
+            </div>
+            <div class="footer-coluna">
+                <h4>SUPORTE</h4>
+                <ul>
+                    <li><a href="sobre.html#ajuda">Central de ajuda</a></li>
+                    <li><a href="sobre.html#contato">Fale conosco</a></li>
+                    <li><a href="termos.html#termos">Política de cancelamento</a></li>
+                    <li><a href="termos.html#termos">Termos de uso</a></li>
+                </ul>
+            </div>
+            <div class="footer-coluna">
+                <h4>PARCEIROS</h4>
+                <ul>
+                    <li><a href="cadastro-gestor.html">Seja uma agência</a></li>
+                    <li><a href="cadastro-parceiro.html">Cadastre sua hospedagem</a></li>
+                    <li><a href="cadastro-parceiro.html">Cia aérea parceira</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="termos.html#termos">Termos</a>
+                <a href="termos.html#cookies">Cookies</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

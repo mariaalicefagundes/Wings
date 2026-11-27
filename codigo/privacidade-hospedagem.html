@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Privacidade e dados</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Privacidade e dados">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"> 
+        </div>
+        <nav class="menu-principal">
+            <ul>
+                <li><a href="hospedagem.html">Painel</a></li>
+                <li><a href="hospedagem.html#acomodacoes">Acomodações</a></li>
+                <li><a href="agendamentos-servicos-hospedagem.html">Reservas</a></li>
+                <li><a href="painel-parceiro-hospedagem.html">Avaliações</a></li>
+            </ul>
+        </nav>
+        <div class="acoes-menu">
+            <a href="configuracoes-hospedagem.html" class="btn-config" title="Configurações">⚙️</a>
+            <span class="tag-perfil">Hospedagem</span>
+            <a href="perfil-hospedagem.html">
+                <span class="avatar">HO</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="conteudo medio">
+
+        <h1>Privacidade e dados</h1>
+        <p class="sub">Gerencie seus consentimentos e seus direitos previstos na LGPD.</p>
+        <div class="cartao">
+            <h2>Consentimentos</h2>
+            <div class="checagem"><input type="checkbox" id="c1" checked disabled><label for="c1">Tratamento de dados para execução do serviço (obrigatório)</label></div>
+            <div class="checagem"><input type="checkbox" id="c2" checked><label for="c2">Receber ofertas e novidades por e-mail</label></div>
+            <div class="checagem"><input type="checkbox" id="c3"><label for="c3">Compartilhar dados com parceiros para ofertas personalizadas</label></div>
+            <div class="acoes"><a href="#salvo" class="btn btn-primario">Salvar consentimentos</a></div>
+        </div>
+        <div class="cartao">
+            <h2>Meus direitos</h2>
+            <p>Você pode solicitar uma cópia dos seus dados ou a exclusão da sua conta.</p>
+            <div class="acoes"><a href="#baixado" class="btn btn-verde">Baixar meus dados</a><a href="#excluir" class="btn btn-perigo">Solicitar exclusão da conta</a></div>
+        </div>
+        <div class="modal-fundo" id="excluir">
+            <div class="modal">
+                <h3>Excluir conta?</h3>
+                <p>Seus dados pessoais serão removidos em até -. Agendamentos ativos precisam ser cancelados antes.</p>
+                <div class="acoes">
+                    <a href="#feito" class="btn btn-perigo">Solicitar exclusão</a>
+                    <a href="#" class="btn btn-contorno">Voltar</a>
+                </div>
+            </div>
+        </div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade-hospedagem.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

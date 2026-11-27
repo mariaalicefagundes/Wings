@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Relatórios</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Relatórios">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="painel-admin.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="painel-admin.html">Painel</a></li><li><a href="gestao-contas.html">Contas</a></li><li><a href="parametros.html">Parâmetros</a></li><li><a href="agenda-admin.html">Agenda</a></li><li><a href="historico-vendas-admin.html">Histórico</a></li><li><a href="relatorios-admin.html" class="ativo">Relatórios</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Administrador</span>
+            <a href="painel-admin.html" class="avatar" title="Meu perfil">AD</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <main class="conteudo ">
+
+        <h1>Relatório de atendimentos</h1>
+        <p class="sub">Número de vendas por período, serviço mais solicitado e horários de pico.</p>
+        <!-- Estados do protótipo (para reativar, tire o comentário):
+        <p class="demo-estados">Estados desta tela (protótipo):<a href="#vazio">nenhum registro</a><a href="#periodo">período inválido</a><a href="#">limpar</a></p>
+        -->
+        <div class="alerta aviso estado" id="vazio">Nenhum atendimento encontrado para o período e filtros selecionados.</div>
+        <div class="alerta erro estado" id="periodo">A data de início não pode ser posterior à data de fim.</div>
+        <form novalidate class="filtros" action="relatorios.html#gerado" method="get">
+            <div class="grupo"><label for="tipo">Tipo de relatório</label><select id="tipo" name="tipo" ><option>Atendimentos por período</option></select></div>
+            <div class="grupo"><label for="de">Data de início</label><input type="date" id="de" name="de"></div>
+            <div class="grupo"><label for="ate">Data de fim</label><input type="date" id="ate" name="ate"></div>
+            <div class="grupo"><label for="emp">Empresa parceira (opcional)</label><select id="emp" name="emp" ><option>Todas</option><option>Agência Exemplo</option><option>Empresa Parceira</option><option>Companhia Aérea Exemplo</option></select></div>
+            <div class="grupo"><label for="srv">Tipo de serviço (opcional)</label><select id="srv" name="srv" ><option>Todos</option><option>Pacote</option><option>Voo</option><option>Hospedagem</option><option>Transporte</option></select></div>
+            <button class="btn btn-verde" type="submit">Gerar Relatório</button>
+        </form>
+        <div class="indicadores">
+            <div class="indicador"><span>Vendas no período</span><strong>-</strong></div>
+            <div class="indicador"><span>Serviço mais solicitado</span><strong>Pacote</strong></div>
+            <div class="indicador"><span>Horário de pico</span><strong>-</strong></div>
+        </div>
+        <div class="cartao"><h2>Vendas por serviço</h2>
+            <div class="grafico">
+                <div class="barra"><div style="height:12%"></div></div><div class="barra"><div style="height:12%"></div></div><div class="barra"><div style="height:12%"></div></div><div class="barra"><div style="height:12%"></div></div>
+            </div>
+            <div class="legenda-grafico"><span>Pacote</span><span>Voo</span><span>Hospedagem</span><span>Transporte</span></div>
+        </div>
+        <div class="tabela-wrap"><table class="tabela"><thead><tr><th>Data</th><th>Serviço</th><th>Empresa parceira</th><th>Vendas</th><th>Valor</th></tr></thead><tbody><tr class=""><td>-</td><td>Pacote</td><td>Agência Exemplo</td><td>-</td><td>-</td></tr><tr class=""><td>-</td><td>Voo</td><td>Companhia Aérea Exemplo</td><td>-</td><td>-</td></tr><tr class=""><td>-</td><td>Hospedagem</td><td>Empresa Parceira</td><td>-</td><td>-</td></tr></tbody></table></div>
+        <div class="acoes"><a href="#exportado" class="btn btn-primario">Exportar PDF</a><a href="#exportado" class="btn btn-verde">Exportar Excel</a></div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade-admin.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Cadastro</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Escolha o tipo de perfil para criar sua conta">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-pagina">
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="home.html">Home</a></li><li><a href="home.html#ofertas">Ofertas</a></li><li><a href="termos.html">Termos e Privacidade</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-cadastro">Cadastrar</a>
+        </div>
+    </header>
+
+    <div class="auth">
+        <aside class="auth-visual" aria-hidden="true">
+            <p class="auth-frase auth-frase-topo"><span class="brilho b1">✦</span>Nós criamos o roteiro…</p>
+            <div class="auth-frase-base">
+                <p class="auth-frase" style="position:static"><span class="brilho b2" style="position:static">✦</span> Você cria as<br>memórias.</p>
+                <span class="auth-trilha"><i></i>&#9992;&#xFE0E;</span>
+            </div>
+        </aside>
+
+        <main class="auth-painel">
+            <h2 class="auth-boasvindas">Crie sua conta e comece a planejar!</h2>
+            <div class="auth-card larga">
+                <h1>Criar sua conta</h1>
+                <p class="sub">Selecione o tipo de perfil para continuar o cadastro</p>
+
+                <div class="grid-perfis">
+                    <label class="opcao-perfil">
+                        <input type="radio" name="perfil" value="cadastro-viajante.html" checked>
+                        <span class="perfil-ic">🧳</span>
+                        <strong>Viajante</strong>
+                        <small>Quero buscar e comprar pacotes de viagem</small>
+                    </label>
+                    <label class="opcao-perfil">
+                        <input type="radio" name="perfil" value="cadastro-gestor.html">
+                        <span class="perfil-ic">🏢</span>
+                        <strong>Gestor da agência</strong>
+                        <small>Quero anunciar e vender pacotes</small>
+                    </label>
+                    <label class="opcao-perfil">
+                        <input type="radio" name="perfil" value="cadastro-parceiro.html">
+                        <span class="perfil-ic">🏨</span>
+                        <strong>Parceiro</strong>
+                        <small>Quero cadastrar hospedagem, voos ou transporte</small>
+                    </label>
+                    <label class="opcao-perfil">
+                        <input type="radio" name="perfil" value="cadastro-admin.html">
+                        <span class="perfil-ic">🛡️</span>
+                        <strong>Administrador</strong>
+                        <small>Quero gerenciar contas e parâmetros do sistema</small>
+                    </label>
+                </div>
+
+                <p class="aviso-perfil">ⓘ Cadastros de gestor e parceiro passam por uma análise antes da liberação do acesso. O cadastro de administrador exige um código de autorização.</p>
+
+                <a href="cadastro-viajante.html" class="btn-continuar" id="btn-continuar">Continuar →</a>
+                <p class="auth-troca">Já tem conta? <a href="login.html">Fazer login</a></p>
+            </div>
+        </main>
+    </div>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // O botão "Continuar" leva ao formulário do perfil marcado.
+        var botao = document.getElementById('btn-continuar');
+        document.querySelectorAll('input[name="perfil"]').forEach(function (r) {
+            r.addEventListener('change', function () { botao.href = r.value; });
+        });
+    </script>
+</body>
+</html>

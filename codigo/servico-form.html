@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Cadastro de serviço</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Cadastro de serviço">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="painel-parceiro.html">Painel</a></li><li><a href="meus-servicos.html" class="ativo">Serviços</a></li><li><a href="agendamentos-servicos.html">Agendamentos</a></li><li><a href="dados-empresa.html">Empresa</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Parceiro</span>
+            <a href="dados-empresa.html" class="avatar" title="Meu perfil">PA</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <main class="conteudo medio">
+
+        <p class="migalhas"><a href="meus-servicos.html">Meus serviços</a> › Cadastro e edição</p>
+        <h1>Cadastro e edição de serviço</h1>
+        <div class="cartao">
+            <form novalidate action="meus-servicos.html#salvo" method="get">
+                <div class="grupo"><label for="tipo">Tipo de serviço</label><select id="tipo" name="tipo" ><option>Hospedagem</option><option>Voo</option><option>Transporte</option></select></div>
+                <div class="grupo"><label for="nome">Nome do serviço</label><input type="text" id="nome" name="nome" placeholder="Nome do serviço" required ></div>
+                <div class="grupo"><label for="desc">Descrição</label><textarea id="desc" rows="3"></textarea></div>
+                <h2>Disponibilidade e valores</h2>
+                <div class="linha"><div class="grupo"><label for="de">Disponível de</label><input type="date" id="de" name="de" placeholder="" required ></div><div class="grupo"><label for="ate">Disponível até</label><input type="date" id="ate" name="ate" placeholder="" required ></div><div class="grupo"><label for="qtd">Quantidade (quartos/assentos)</label><input type="number" id="qtd" name="qtd" placeholder="" required ></div></div>
+                <div class="linha"><div class="grupo"><label for="valor">Valor (R$)</label><input type="number" id="valor" name="valor" placeholder="" required ></div><div class="grupo"><label for="cob">Cobrança</label><select id="cob" name="cob" ><option>Por noite</option><option>Por passageiro</option><option>Por viagem</option></select></div></div>
+                <h2>Campos específicos</h2>
+                <div class="linha"><div class="grupo"><label for="orig">Origem / Cidade</label><input type="text" id="orig" name="orig" placeholder="Origem" ></div><div class="grupo"><label for="dest">Destino</label><input type="text" id="dest" name="dest" placeholder="Destino" ></div><div class="grupo"><label for="hor">Horário</label><input type="time" id="hor" name="hor" placeholder="" ></div></div>
+                <div class="acoes"><button class="btn btn-primario" type="submit">Salvar serviço</button><a href="meus-servicos.html" class="btn btn-contorno">Cancelar</a></div>
+            </form>
+        </div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade-parceiro.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

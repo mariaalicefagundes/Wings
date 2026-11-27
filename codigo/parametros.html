@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Parâmetros do sistema</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Parâmetros do sistema">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="painel-admin.html">Painel</a></li><li><a href="gestao-contas.html">Contas</a></li><li><a href="parametros.html" class="ativo">Parâmetros</a></li><li><a href="agenda-admin.html">Agenda</a></li><li><a href="historico-vendas-admin.html">-</a></li><li><a href="relatorios-admin.html">Relatórios</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Administrador</span>
+            <a href="painel-admin.html" class="avatar" title="Meu perfil">AD</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <main class="conteudo medio">
+
+        <h1>Parâmetros do sistema</h1>
+        <p class="sub">Regras gerais aplicadas a todas as agências.</p>
+        <div class="cartao">
+            <form novalidate action="parametros.html#salvo" method="get">
+                <div class="linha"><div class="grupo"><label for="prazo">Antecedência mínima para cancelamento (horas)</label><input type="number" id="prazo" name="prazo" placeholder="" required value="24"></div><div class="grupo"><label for="tipopac">Aplicar ao tipo de pacote</label><select id="tipopac" name="tipopac" ><option>Todos os tipos</option><option>Voo</option><option>Hospedagem</option><option>Ônibus</option><option>Carro (autônomo)</option></select></div><div class="grupo"><label for="bloq">Tempo de bloqueio após tentativas inválidas (min)</label><input type="number" id="bloq" name="bloq" placeholder="" required value="15"></div></div>
+                <div class="linha"><div class="grupo"><label for="tent">Tentativas de login antes do bloqueio</label><input type="number" id="tent" name="tent" placeholder="" required value="3"></div><div class="grupo"><label for="link">Validade do link de senha (minutos)</label><input type="number" id="link" name="link" placeholder="" required value="30"></div></div>
+                <div class="linha"><div class="grupo"><label for="lemb">Antecedência do lembrete (horas)</label><input type="number" id="lemb" name="lemb" placeholder="" required value="24"></div><div class="grupo"><label for="dmax">Desconto máximo permitido (%)</label><input type="number" id="dmax" name="dmax" placeholder="" required value="30"></div></div>
+                <div class="acoes"><button class="btn btn-primario" type="submit">Salvar parâmetros</button><a href="painel-admin.html" class="btn btn-contorno">Cancelar</a></div>
+            </form>
+        </div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade-admin.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

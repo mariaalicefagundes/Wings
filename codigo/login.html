@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Login</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Login">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-pagina">
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="home.html">Home</a></li><li><a href="home.html#ofertas">Ofertas</a></li><li><a href="termos.html">Termos e Privacidade</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-cadastro">Cadastrar</a>
+        </div>
+    </header>
+
+    <div class="auth">
+        <aside class="auth-visual" aria-hidden="true">
+            <p class="auth-frase auth-frase-topo"><span class="brilho b1">✦</span>Nós criamos o roteiro…</p>
+            <div class="auth-frase-base">
+                <p class="auth-frase" style="position:static"><span class="brilho b2" style="position:static">✦</span> Você cria as<br>memórias.</p>
+                <span class="auth-trilha"><i></i>&#9992;&#xFE0E;</span>
+            </div>
+        </aside>
+
+        <main class="auth-painel">
+            <h2 class="auth-boasvindas">Bem-vindo à nossa agência de viagens!</h2>
+            <div class="auth-card">
+                <p class="auth-sub">Entre para planejar sua próxima viagem!</p>
+
+                <!-- Estados do protótipo
+                <p class="demo-estados">Estados desta tela (protótipo):<a href="#bloqueada">conta bloqueada</a><a href="#invalida">credenciais inválidas</a><a href="#expirada">sessão expirada</a><a href="#">limpar</a></p>
+                -->
+                <div class="alerta erro estado" id="bloqueada">Conta temporariamente bloqueada. Tente novamente às HH:MM.</div>
+                <div class="alerta erro estado" id="invalida">E-mail ou senha incorretos. 2 tentativa(s) restante(s).</div>
+                <div class="alerta aviso estado" id="expirada">Sessão expirada. Faça login novamente.</div>
+
+                <form novalidate id="form-login" action="painel-viajante.html" method="get">
+                    <div class="grupo"><label for="email">E-mail</label>
+                        <div class="campo"><input type="email" id="email" name="email" class="ic-email" placeholder="seu@email.com" required></div></div>
+                    <div class="grupo"><label for="senha">Senha</label>
+                        <div class="campo"><input type="password" id="senha" name="senha" class="ic-senha" placeholder="••••••••" required>
+                            <button type="button" class="ver-senha" id="ver-senha" aria-label="Mostrar senha"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div></div>
+                    <div class="auth-linha">
+                        <label><input type="checkbox" id="manter"> Lembrar-me</label>
+                        <a href="recuperar-senha.html">Esqueceu a senha?</a>
+                    </div>
+                    <button type="submit" class="btn btn-primario btn-entrar">&#9992;&#xFE0E; Entrar</button>
+                </form>
+
+                <div class="auth-ou">ou continue com</div>
+                <div class="auth-social">
+                    <a href="#" class="btn-social"><span class="ic-g">G</span> Google</a>
+                    <a href="#" class="btn-social"><span class="ic-f">f</span> Facebook</a>
+                </div>
+                <p class="auth-troca">Ainda não tem conta? <a href="cadastro.html">Cadastre-se</a></p>
+            </div>
+        </main>
+    </div>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mostrar / ocultar senha
+        document.getElementById('ver-senha').addEventListener('click', function () {
+            var s = document.getElementById('senha');
+            s.type = s.type === 'password' ? 'text' : 'password';
+        });
+        // Protótipo: o painel aberto depende do tipo de conta.
+        // (No sistema real, quem decide isso é o servidor, pelo cadastro do usuário.)
+        // Para testar: use um e-mail contendo "admin", "gestor" ou "parceiro"; qualquer outro abre o painel do viajante.
+        document.getElementById('form-login').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var email = document.getElementById('email').value.toLowerCase();
+            var destino = 'painel-viajante.html';
+            if (email.indexOf('admin') > -1) destino = 'painel-admin.html';
+            else if (email.indexOf('gestor') > -1) destino = 'painel-gestor.html';
+            else if (email.indexOf('hospedagem') > -1) destino = 'hospedagem.html';
+                else if (email.indexOf('aerea') > -1) destino = 'ciaAerea.html';        
+            else if (email.indexOf('parceiro') > -1) destino = 'painel-parceiro.html';
+            window.location.href = destino;
+        });
+    </script>
+</body>
+</html>

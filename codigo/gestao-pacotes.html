@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Gestão de pacotes</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Gestão de pacotes">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="home.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul><li><a href="painel-gestor.html">Painel</a></li><li><a href="gestao-pacotes.html" class="ativo">Pacotes</a></li><li><a href="descontos.html">Descontos</a></li><li><a href="agenda.html">Agenda</a></li><li><a href="historico-vendas.html">Vendas</a></li><li><a href="relatorios.html">Relatórios</a></li></ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Gestor</span>
+            <a href="painel-gestor.html" class="avatar" title="Meu perfil">GE</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <main class="conteudo ">
+
+        <div class="cabecalho-tela"><div><h1>Gestão de pacotes</h1><p class="sub">Pacotes oferecidos pela agência.</p></div><a href="pacote-form.html" class="btn btn-primario">+ Novo pacote</a></div>
+        <div class="tabela-wrap"><table class="tabela"><thead><tr><th>Pacote</th><th>Destino</th><th>Duração</th><th>Preço</th><th>Status</th><th>Ações</th></tr></thead><tbody><tr class=""><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status ativo">Ativo</span></td><td><a href="pacote-form.html" class="btn btn-verde btn-pequeno">Editar</a> <a href="#excluir" class="btn btn-contorno btn-pequeno">Excluir</a></td></tr><tr class=""><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status ativo">Ativo</span></td><td><a href="pacote-form.html" class="btn btn-verde btn-pequeno">Editar</a> <a href="#excluir" class="btn btn-contorno btn-pequeno">Excluir</a></td></tr><tr class=""><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status ativo">Ativo</span></td><td><a href="pacote-form.html" class="btn btn-verde btn-pequeno">Editar</a> <a href="#excluir" class="btn btn-contorno btn-pequeno">Excluir</a></td></tr><tr class=""><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status pendente">Rascunho</span></td><td><a href="pacote-form.html" class="btn btn-verde btn-pequeno">Editar</a> <a href="#excluir" class="btn btn-contorno btn-pequeno">Excluir</a></td></tr></tbody></table></div>
+        <div class="modal-fundo" id="excluir">
+            <div class="modal">
+                <h3>Excluir pacote?</h3>
+                <p>O pacote será removido da vitrine. Agendamentos já confirmados não são afetados.</p>
+                <div class="acoes">
+                    <a href="#excluido" class="btn btn-perigo">Excluir</a>
+                    <a href="#" class="btn btn-contorno">Voltar</a>
+                </div>
+            </div>
+        </div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade-gestor.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

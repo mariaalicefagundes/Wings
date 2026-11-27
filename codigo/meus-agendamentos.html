@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WINGS - Meus agendamentos</title>
+    <meta name="author" content="Grupo agência de pacotes de viagens - 1ºDS-B">
+    <meta name="description" content="Meus agendamentos">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="telas.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="painel-viajante.html"><img alt="WINGS" src="./imagens/LogoWingsTranspMaior.png"></a>
+        </div>
+        <nav class="menu-principal">
+            <ul>
+                <li><a href="painel-viajante.html">Home</a></li>
+                <li><a href="painel-viajante.html#ofertas">Ofertas</a></li>
+                <li><a href="painel-viajante.html#painel-viajante">Painel</a></li>
+                <li><a href="busca.html">Buscar</a></li>
+                <li><a href="meus-agendamentos.html">Minhas Viagens</a></li>
+            </ul>
+        </nav>
+        <div class="acoes-menu">
+            <span class="tag-perfil">Viajante</span>
+            <a href="perfil.html" class="avatar" title="Meu perfil">VI</a>
+            <a href="login.html" class="btn-login">Sair</a>
+        </div>
+    </header>
+
+    <main class="conteudo ">
+
+        <h1>Meus agendamentos</h1>
+        <p class="sub">Acompanhe, consulte o voucher ou cancele dentro do prazo.</p>
+        <input type="radio" name="aba" id="tab-todos" checked hidden><input type="radio" name="aba" id="tab-conf" hidden><input type="radio" name="aba" id="tab-canc" hidden>
+        <div class="abas"><label for="tab-todos">Todos</label><label for="tab-conf">Confirmados</label><label for="tab-canc">Cancelados</label></div>
+        <div class="tabela-wrap"><table class="tabela"><thead><tr><th>Nº</th><th>Destino</th><th>Saída</th><th>Valor</th><th>Status</th><th>Ações</th></tr></thead><tbody><tr class="g-conf"><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status ativo">Confirmado</span></td><td><a class="btn btn-verde btn-pequeno" href="voucher.html">Voucher</a> <a class="btn btn-contorno btn-pequeno" href="cancelar-agendamento.html">Cancelar</a></td></tr><tr class="g-conf"><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status ativo">Confirmado</span></td><td><a class="btn btn-verde btn-pequeno" href="voucher.html">Voucher</a> <a class="btn btn-contorno btn-pequeno" href="cancelar-agendamento.html">Cancelar</a></td></tr><tr class="g-conf"><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status info">Realizado</span></td><td><a class="btn btn-verde btn-pequeno" href="voucher.html">Voucher</a></td></tr><tr class="g-canc"><td>-</td><td>-</td><td>-</td><td>-</td><td><span class="badge-status cancelado">Cancelado</span></td><td>—</td></tr></tbody></table></div>
+<a href="#" class="toast estado" id="salvo">✔ Alterações salvas com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="feito">✔ Ação realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aprovado">✔ Solicitação aprovada. <span>fechar</span></a><a href="#" class="toast estado" id="recusado">✔ Solicitação recusada. <span>fechar</span></a><a href="#" class="toast estado" id="baixado">✔ Arquivo gerado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="exportado">✔ Relatório exportado. (No sistema real, o download começa aqui.) <span>fechar</span></a><a href="#" class="toast estado" id="cancelado">✔ Cancelamento realizado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="excluido">✔ Exclusão realizada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="bloqueado">✔ Conta bloqueada com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="aplicado">✔ Desconto aplicado com sucesso. <span>fechar</span></a><a href="#" class="toast estado" id="filtrado">✔ Filtros aplicados. <span>fechar</span></a><a href="#" class="toast estado" id="gerado">✔ Relatório gerado com sucesso. <span>fechar</span></a>
+    </main>
+
+    <footer class="rodape rodape-compacto">
+        <div class="footer-inferior">
+            <p>&copy; 2026 WINGS. Todos os direitos reservados.</p>
+            <div class="links-legais">
+                <a href="termos.html">Termos de uso</a>
+                <a href="termos.html#privacidade">Privacidade</a>
+                <a href="privacidade.html">Meus dados</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
