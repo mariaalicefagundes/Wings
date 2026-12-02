@@ -267,3 +267,82 @@ body:has(#email:target) input[name="email"], body:has(#cpf:target) input[name="c
 #tab-todos:checked ~ .abas label[for="tab-todos"], #tab-conf:checked ~ .abas label[for="tab-conf"], #tab-canc:checked ~ .abas label[for="tab-canc"],
 #tab-gest:checked ~ .abas label[for="tab-gest"], #tab-parc:checked ~ .abas label[for="tab-parc"], #tab-sem:checked ~ .abas label[for="tab-sem"], #tab-dia:checked ~ .abas label[for="tab-dia"] { text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 3px; }
 .abas { flex-wrap: wrap; }
+
+@media (max-width: 800px) {
+
+  :root { --altura-header: 100px; }
+
+  /* Cabeçalho compacto: logo e botões em cima, menu em uma linha rolável embaixo */
+  header {
+    height: var(--altura-header);
+    min-height: 0;
+    padding: .4rem 4%;
+    flex-wrap: wrap;
+    align-content: center;
+    gap: .25rem .6rem;
+  }
+  header .logo { order: 1; }
+  header .logo img, header > a img { height: 40px; width: auto; }
+  header .acoes-menu { order: 2; margin-left: auto; gap: .5rem; }
+  header .menu-principal { order: 3; flex: 0 0 100%; overflow-x: auto; scrollbar-width: none; }
+  header .menu-principal::-webkit-scrollbar { display: none; }
+  header .menu-principal ul { flex-wrap: nowrap; gap: 1.2rem; white-space: nowrap; }
+  header .menu-principal a { font-size: .95rem; padding-bottom: 2px; }
+  .btn-login, .btn-cadastro { padding: .35rem .9rem; font-size: .85rem; }
+
+  /* Espaço para o cabeçalho fixo não cobrir o conteúdo */
+  .conteudo { margin-top: calc(var(--altura-header) + 1rem); }
+  .banner { margin-top: var(--altura-header); height: 300px; padding: 1.2rem 5%; }
+  .pagina-ofertas > div[aria-hidden="true"] { height: calc(var(--altura-header) + .5rem) !important; }
+
+  /* Banner da home: o texto "Localização" não pode cobrir a busca */
+  .localizacao { bottom: 4.6rem; font-size: 1.5rem; left: 5%; }
+  .form-busca { bottom: 1rem; }
+  .btn-banner-next { width: 38px; height: 38px; }
+  .banner-info h1 { font-size: 1.6rem; }
+
+  /* Barra de categorias: cabe na tela e rola para o lado */
+  .barra-categorias { width: 94%; padding: .6rem 1rem; margin-bottom: 2.5rem; }
+  .lista-categorias { justify-content: flex-start; gap: 1.2rem; scrollbar-width: none; }
+  .lista-categorias::-webkit-scrollbar { display: none; }
+  .opcao-categoria { font-size: 1rem; white-space: nowrap; }
+  .botao-historico { display: none; }
+
+  /* Títulos e espaçamentos */
+  main h1 { font-size: 2rem; }
+  .conteudo h1 { font-size: 1.7rem; }
+  .titulo-ofertas { font-size: 1.5rem; padding: .5rem 1.6rem; margin-left: 0; }
+  .secao-ofertas { width: 92%; }
+
+  .tabela-wrap { -webkit-overflow-scrolling: touch; }
+  table.tabela { min-width: 520px; }
+
+  /* Telas de login/cadastro (a regra do auth.css usa 150px; aqui acompanha o cabeçalho) */
+  .auth-pagina .auth { margin-top: var(--altura-header); }
+  .auth-pagina .auth-visual { height: 170px; }
+  .auth-pagina .auth-painel { padding: 1.2rem 1rem 2rem; }
+  .auth-pagina .auth-boasvindas { font-size: 1.3rem; }
+  .auth-pagina .auth-card, .auth-pagina .auth-card.larga { max-width: 100%; }
+
+  .auth-pagina .auth { grid-template-columns: minmax(0, 1fr); }
+  .auth-pagina .auth-card { min-width: 0; padding: 1.4rem 1rem; }
+  .duas-colunas > *, .resultado > *, .voucher-corpo > * { min-width: 0; }
+  .linha { grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); }
+
+  /* Formulários e botões fáceis de tocar */
+  input, select, textarea { font-size: 16px; }   /* evita o zoom automático no iPhone */
+  .btn, button, .btn-primario, .btn-contorno { min-height: 44px; }
+  .acoes { flex-wrap: wrap; }
+  .abas, .filtros { flex-wrap: wrap; }
+}
+
+/* ---------- Celular pequeno (até 480px) ---------- */
+@media (max-width: 480px) {
+  header .acoes-menu .tag-perfil { display: none; }   
+  .conteudo { width: 92%; }
+  .cartao { padding: 1.1rem; }
+  .indicadores { grid-template-columns: 1fr 1fr; }
+  .btn-banner-next { display: none; }
+  .localizacao { font-size: 1.3rem; }
+  .paginacao { flex-wrap: wrap; }
+}
